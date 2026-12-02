@@ -2,9 +2,9 @@ PhaseSlip for LUNA - End User License Agreement
 
 Copyright (c) 2026 Gabriel Worm. All rights reserved.
 
-PhaseSlip for LUNA (the "Add On") is licensed, not sold. By installing or
-using the Add On you accept this agreement. If you do not accept it, do not
-install or use the Add On.
+PhaseSlip for LUNA (the "Add On") is licensed by Gabriel Worm (the
+"seller"), not sold. By installing or using the Add On you accept this
+agreement. If you do not accept it, do not install or use the Add On.
 
 1. License. Each license key bought on Gumroad lets one person install and
    use the Add On in LUNA on one computer at a time. The key is activated
@@ -33,16 +33,23 @@ install or use the Add On.
    uses them, or anything made from them, to train any artificial
    intelligence model.
 
-5. Privacy. The only data that leaves your computer is the license check:
-   the license key and the product id are sent to Gumroad
+5. Privacy. Only two things ever leave your computer. One is the license
+   check: the license key and the product id are sent to Gumroad
    (api.gumroad.com), which answers with the state of the purchase,
-   including the buyer's email. LUNA asks your permission before the Add On
-   may reach that server. The key, the email of the purchase, the dates of
-   the activation and of the trial and a random id made for this install are
-   kept in your operating system's credential store, through LUNA. There is
-   no analytics, tracking or advertising. Gumroad handles the purchase under
-   its own privacy policy. To ask what data about you the seller holds, or
-   to have it deleted, write to the support email below.
+   including the buyer's email. The other is a problem report, and only when
+   you press Send in "Report a problem": the text shown on that screen (what
+   you wrote, the Add On version, the system name LUNA reports, the license
+   type and recent errors, with your folders, emails and license key taken
+   out) goes to the seller's report service
+   (app-reports.app-reports-worker.workers.dev) and is kept as a private
+   issue on GitHub, read only by the seller. LUNA asks your permission
+   before the Add On may reach either server. The key, the email of the
+   purchase, the dates of the activation and of the trial and a random id
+   made for this install are kept in your operating system's credential
+   store, through LUNA. There is no analytics, tracking or advertising.
+   Gumroad handles the purchase under its own privacy policy. To ask what
+   data about you the seller holds, or to have it deleted, write to the
+   support email below.
 
 6. Ownership. The Add On and every copy of it remain the property of Gabriel
    Worm.
@@ -51,8 +58,8 @@ install or use the Add On.
    purchase is refunded or charged back. When it ends you must stop using
    the Add On and remove it from LUNA.
 
-8. Refunds. Refunds follow the applicable consumer law and the refund policy
-   of Gumroad at the time of the purchase.
+8. Refunds. You can ask for a refund within 14 days of the purchase.
+   Consumer law gives you more where it applies.
 
 9. No warranty. The Add On is provided "as is", without warranty of any
    kind, express or implied, including the warranties of merchantability,
