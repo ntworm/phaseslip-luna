@@ -19,7 +19,7 @@ It is for engineers and producers who record or mix multi-mic sources in LUNA: d
 PhaseSlip for LUNA is in open beta: it is free to try and not on sale yet. Get a free 20-day key, use it on your real sessions, and tell me what broke or what you miss with **Report a problem**, at the top of the PhaseSlip window. The paid release comes after the beta.
 
 - Free 20-day key: https://gabworm.gumroad.com/l/phaseslip-luna-trial
-- Install: get it from UA Universe, or download `PhaseSlip-0.1.0.lunaaddon` from the [latest release](../../releases/latest) and double-click it. Open PhaseSlip, press **License** and paste your key.
+- Install: get it from UA Universe, or download `PhaseSlip-LUNA-1.0.0.lunaaddon` from the [latest release](../../releases/latest) and double-click it. Open PhaseSlip, press **License** and paste your key.
 
 ## Requirements
 
