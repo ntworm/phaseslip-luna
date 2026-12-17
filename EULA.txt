@@ -14,7 +14,7 @@ agreement. If you do not accept it, do not install or use the Add On.
    seller to reset it.
 
 2. Trial. A free trial key lets one person evaluate the Add On on one
-   computer for 10 days from its first activation. Each computer gets one
+   computer for 20 days from its first activation. Each computer gets one
    trial. Measuring and listening keep working after the trial; applying
    alignment, splitting clips and changing polarity stop until a license key
    is activated. The Add On never changes, disables or deletes anything else
