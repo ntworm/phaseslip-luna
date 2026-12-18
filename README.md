@@ -10,7 +10,7 @@ PhaseSlip is a LUNA Add On that does it for you. Pick a reference track, and it 
 - Finds inverted polarity.
 - You hear the original and the aligned version before anything is written.
 - Nothing is written before you press Apply, and every Apply can be undone with LUNA's Undo.
-- Runs on your computer: your audio never leaves it. It connects only for the license check with Gumroad and, when you press Send, for a problem report; LUNA asks you to allow both.
+- Runs on your computer: your audio never leaves it. It connects only for the license check with Gumroad, the version check and problem reports; LUNA asks you to allow it. Failure reports are off until you say yes: the first time you open PhaseSlip it asks once (Send failure reports / Don't send), and you can change it later in **Report a problem**. A report holds the error text, the Add On version, the system name and version, the license type and the last 20 console errors, with folders, e-mails and license keys taken out.
 
 It is for engineers and producers who record or mix multi-mic sources in LUNA: drums, guitar amps with two mics, piano, choirs, and dialogue with boom and lavs.
 
@@ -19,7 +19,7 @@ It is for engineers and producers who record or mix multi-mic sources in LUNA: d
 PhaseSlip for LUNA is in open beta: it is free to try and not on sale yet. Get a free 20-day key, use it on your real sessions, and tell me what broke or what you miss with **Report a problem**, at the top of the PhaseSlip window. The paid release comes after the beta.
 
 - Free 20-day key: https://gabworm.gumroad.com/l/phaseslip-luna-trial
-- Install: get it from UA Universe, or download `PhaseSlip-LUNA-1.0.1.lunaaddon` from the [latest release](../../releases/latest) and double-click it. Open PhaseSlip, press **License** and paste your key.
+- Install: get it from UA Universe, or download `PhaseSlip-LUNA-1.0.2.lunaaddon` from the [latest release](../../releases/latest) and double-click it. Open PhaseSlip, press **License** and paste your key.
 
 ## Requirements
 

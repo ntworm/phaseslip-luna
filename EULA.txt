@@ -1,4 +1,4 @@
-PhaseSlip for LUNA - End User License Agreement
+PhaseSlip (LUNA Add On) - End User License Agreement
 
 Copyright (c) 2026 Gabriel Worm. All rights reserved.
 
@@ -7,18 +7,29 @@ PhaseSlip for LUNA (the "Add On") is licensed by Gabriel Worm (the
 agreement. If you do not accept it, do not install or use the Add On.
 
 1. License. Each license key bought on Gumroad lets one person install and
-   use the Add On in LUNA on one computer at a time. The key is activated
-   once, online, inside the Add On, and then works offline on that computer;
-   the Add On checks the purchase again about once a week when it can reach
-   the license server. To move the key to another computer, contact the
-   seller to reset it.
+   use the Add On, on one computer. The Add On is a PhaseSlip product of its
+   own: it has its own key, and a key of another PhaseSlip product does not
+   unlock it.
+   Activation needs the internet. The PhaseSlip license server checks the
+   key with Gumroad and sends back a license signed for this computer.
+   To move the key to another computer, email the seller.
+   After the activation PhaseSlip works offline for up to 14 days from the
+   last check. It renews by itself when it is online, from day 7. Without a
+   check by then, aligning, applying and saving lock until PhaseSlip can
+   connect; measuring and listening keep working. Moving the clock of the
+   computer back more than an hour locks PhaseSlip until it connects.
 
-2. Trial. A free trial key lets one person evaluate the Add On on one
-   computer for 20 days from its first activation. Each computer gets one
-   trial. Measuring and listening keep working after the trial; applying
-   alignment, splitting clips and changing polarity stop until a license key
-   is activated. The Add On never changes, disables or deletes anything else
-   on your computer or in your LUNA sessions.
+2. Trial. The free trial key is per product: the trial of the Add On does
+   not cover another PhaseSlip product. It works like a paid key. The trial
+   lasts 20 days from its first activation. The license server keeps one
+   trial per computer. LUNA does not give Add Ons a hardware id, so for the
+   Add On "computer" means this LUNA installation: the Add On keeps a random
+   id in LUNA's own storage.
+   Reinstalling LUNA or clearing its storage counts as a new computer for
+   activation; to move a key or a trial, email the seller. When the trial ends, applying alignment, splitting clips and
+   changing polarity stop until a license key is activated; measuring and
+   listening keep working. The Add On never changes, disables or deletes
+   anything else on your computer or in your LUNA sessions.
 
 3. Restrictions. You may not copy the Add On except to install it under this
    agreement; share, sell, rent, lend or otherwise redistribute the Add On or
@@ -33,23 +44,28 @@ agreement. If you do not accept it, do not install or use the Add On.
    uses them, or anything made from them, to train any artificial
    intelligence model.
 
-5. Privacy. Only two things ever leave your computer. One is the license
-   check: the license key and the product id are sent to Gumroad
-   (api.gumroad.com), which answers with the state of the purchase,
-   including the buyer's email. The other is a problem report, and only when
-   you press Send in "Report a problem": the text shown on that screen (what
-   you wrote, the Add On version, the system name LUNA reports, the license
-   type and recent errors, with your folders, emails and license key taken
-   out) goes to the seller's report service
+5. Privacy. Only three things ever leave your computer. One is the license
+   check: to activate and to renew, the license key and a code derived from
+   the id of this computer, not the id itself, are sent to the PhaseSlip
+   license server (app-reports.app-reports-worker.workers.dev), which checks
+   the key with Gumroad and sends back a license signed for this computer.
+   Another is a problem report: when you press Send in "Report a problem",
+   or on its own when the Add On fails (only if you chose "Send failure
+   reports" when the Add On asked you once, and you can change that choice
+   with "Send failure reports automatically" on that screen; nothing is
+   sent on its own by default), the text of that screen (what you wrote,
+   if anything, the Add On version, the system name LUNA reports, the
+   license type and recent errors, with your folders, emails and license key
+   taken out) goes to the seller's report service
    (app-reports.app-reports-worker.workers.dev) and is kept as a private
-   issue on GitHub, read only by the seller. LUNA asks your permission
-   before the Add On may reach either server. The key, the email of the
-   purchase, the dates of the activation and of the trial and a random id
-   made for this install are kept in your operating system's credential
-   store, through LUNA. There is no analytics, tracking or advertising.
-   Gumroad handles the purchase under its own privacy policy. To ask what
-   data about you the seller holds, or to have it deleted, write to the
-   support email below.
+   issue on GitHub, read only by the seller. The last is the check for a
+   newer version, which sends nothing about you. LUNA asks your permission
+   before the Add On may reach either server. The license, the dates of the
+   activation and of the trial and a random id made for this install are
+   kept in your operating system's credential store, through LUNA. There is
+   no analytics, tracking or advertising. Gumroad handles the purchase under
+   its own privacy policy. To ask what data about you the seller holds, or
+   to have it deleted, write to the support email below.
 
 6. Ownership. The Add On and every copy of it remain the property of Gabriel
    Worm.
