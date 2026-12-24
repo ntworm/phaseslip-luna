@@ -24,7 +24,7 @@ It is for engineers and producers who record or mix multi-mic sources in LUNA: d
 
 ## Requirements
 
-LUNA 3.1.1 or newer. Tested on Windows; the Mac build of LUNA is not tested yet, so reports from Mac are very welcome.
+LUNA 3.1.1 or newer. Tested on Windows.
 
 ## License and support
 
