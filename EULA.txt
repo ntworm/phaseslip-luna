@@ -19,8 +19,8 @@ agreement. If you do not accept it, do not install or use the Add On.
    connect; measuring and listening keep working. Moving the clock of the
    computer back more than an hour locks PhaseSlip until it connects.
 
-2. Trial. The free trial key is per edition: the trial of the Add On does
-   not cover another PhaseSlip edition. It works like a paid key. The trial
+2. Trial. One free trial key opens the trial of the three PhaseSlip editions,
+   and each edition counts its own days. It works like a paid key. The trial
    lasts 20 days from its first activation. The license server keeps one
    trial per computer. LUNA does not give Add Ons a hardware id, so for the
    Add On "computer" means this LUNA installation: the Add On keeps a random
