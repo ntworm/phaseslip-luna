@@ -14,13 +14,13 @@ PhaseSlip is a LUNA Add On that aligns the phase between clips that recorded the
 
 It is for engineers and producers who record or mix multi-mic sources in LUNA: drums, guitar amps with two mics, piano, choirs, and dialogue with boom and lavs.
 
-## Try it, then buy it
+## Trial and license
 
 - Free 20-day trial key: https://gabworm.gumroad.com/l/phaseslip-trial
 - License, US$19.90, one computer per key: https://gabworm.gumroad.com/l/phaseslip
 - One purchase covers the three editions: the same key also activates the Ableton Live extension and the standalone app.
 - Manual: https://ntworm.github.io/phaseslip-desktop/manual/
-- Install: get it from UA Universe, or download `PhaseSlip-LUNA-1.0.6.lunaaddon` from the [latest release](../../releases/latest) and double-click it. Open PhaseSlip, press **License** and paste your key. If you update from 1.0.2, PhaseSlip asks for your license key once. Open **License**, paste the same key and press **Activate**, with the computer online.
+- Install: get it from UA Universe, or download `PhaseSlip-LUNA-1.0.6.lunaaddon` from the [latest release](../../releases/latest) and double-click it. Open PhaseSlip, press **License**, paste your key and press **Activate**, with the computer online. If you update from 1.0.2, PhaseSlip asks for your license key once: paste the same key.
 
 ## Requirements
 
